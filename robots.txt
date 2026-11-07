@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://geoengenharia-ia.com.br/sitemap.xml
